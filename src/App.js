@@ -4,6 +4,7 @@ import Home from "./Home/Home";
 import Search from "./Search/Search";
 import MyBookings from "./MyBookings/MyBookings";
 import Footer from "./components/Footer/Footer";
+import DownloadApp from "./components/Sections/DownloadApp/DownloadApp";
 
 export default function App() {
   return (
@@ -14,7 +15,8 @@ export default function App() {
         <Route path="/search" element={<Search />} />
         <Route path="/my-bookings/*" element={<MyBookings />} />
       </Routes>
-      <Footer />
+      <DownloadApp />
+      <Footer />    
     </>
   );
 }

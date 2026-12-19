@@ -7,6 +7,10 @@ import styles from "./Home.module.css";
 import chef from "../assets/chef.png";
 import offer1 from "../assets/restoffer1.png";
 import offer2 from "../assets/restoffer2.png";
+import ReserveInfo from "../components/Sections/ReserveInfo";
+import Blogs from "../components/Sections/Blogs/Blogs";
+import TableBooking from "../components/Sections/TableBooking";
+import FAQs from "../components/Sections/FAQs/FAQs";
 
 const offers = [offer1, offer2, offer1, offer2, offer1, offer2];
 
@@ -43,6 +47,10 @@ export default function Home() {
           ))}
         </Swiper>
       </section>
+      <ReserveInfo />
+      <Blogs />
+      <TableBooking />
+      <FAQs />
     </div>
   );
 }
