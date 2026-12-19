@@ -1,0 +1,7 @@
+.promo { background: #2aa7ff; color: #fff; text-align: center; font-size: 13px; padding: 6px 12px; }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 5%; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.08); flex-wrap: wrap; }
+.links { display: flex; gap: 24px; flex-wrap: wrap; }
+.links a { color: #1b1b1b; text-decoration: none; font-size: 15px; }
+.links a:hover { color: #2aa7ff; }
+.cta { background: #2aa7ff; color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 8px; font-size: 14px; }
+@media (max-width: 768px) { .links { gap: 14px; order: 3; width: 100%; justify-content: center; } }

@@ -1,11 +1,22 @@
 import { Link } from "react-router-dom";
+import styles from "./NavBar.module.css";
+import logo from "../../assets/restaurant-logo.png";
 
 export default function NavBar() {
   return (
-    <nav style={{ display: "flex", gap: 24, padding: "16px 32px", background: "#fff", boxShadow: "0 1px 4px rgba(0,0,0,.1)" }}>
-      <Link to="/">Find Restaurants</Link>
-      <Link to="/">Locations</Link>
-      <Link to="/my-bookings">Reservations</Link>
-    </nav>
+    <header>
+      <div className={styles.promo}>Skip the wait! Reserve your table online today.</div>
+      <nav className={styles.nav}>
+        <Link to="/"><img src={logo} alt="Restaurant logo" height="40" /></Link>
+        <div className={styles.links}>
+          <Link to="/">Find Restaurants</Link>
+          <Link to="/">Locations</Link>
+          <Link to="/my-bookings">Reservations</Link>
+          <Link to="/">Special Offers</Link>
+          <Link to="/">Services</Link>
+        </div>
+        <Link to="/my-bookings" className={styles.cta}>My Bookings</Link>
+      </nav>
+    </header>
   );
 }

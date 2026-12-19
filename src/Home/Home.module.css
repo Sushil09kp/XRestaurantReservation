@@ -1,0 +1,9 @@
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 40px 8%; background: linear-gradient(180deg, #eaf5ff, #fff); flex-wrap: wrap; }
+.heroText { max-width: 480px; }
+.heroText h2 { font-size: 44px; margin: 8px 0 12px; }
+.heroText h2 span { color: #2aa7ff; }
+.tag { color: #555; font-size: 14px; }
+.chef { max-width: 280px; width: 100%; }
+.searchCard { max-width: 960px; margin: -24px auto 32px; background: #fff; border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.1); padding: 8px; }
+.offers { max-width: 1100px; margin: 0 auto; padding: 0 16px 40px; }
+@media (max-width: 640px) { .heroText h2 { font-size: 32px; } }
