@@ -47,15 +47,14 @@ export default function BookingModal({ restaurant, onClose }) {
       setError("Please select a date and a time slot");
       return;
     }
-    const booking = {
-      id: Date.now(),
+        const booking = {
       restaurantName: restaurant.restaurantName,
       address: restaurant.address,
       city: restaurant.city,
       state: restaurant.state,
       rating: restaurant.rating,
-      date: dateKey,
-      time: slot,
+      bookingDate: new Date(`${dateKey}T00:00:00`).toISOString(),
+      bookingTime: slot,
     };
     let existing = [];
     try {
