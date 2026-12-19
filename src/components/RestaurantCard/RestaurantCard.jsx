@@ -1,11 +1,29 @@
-export default function RestaurantCard({ restaurant, onBook }) {
+import styles from "./RestaurantCard.module.css";
+import icon from "../../assets/restaurant.png";
+import thumb from "../../assets/thumbsup.png";
+
+export default function RestaurantCard({ restaurant, onBook, chips = [] }) {
   return (
-    <div style={{ background: "#fff", borderRadius: 12, padding: 20, boxShadow: "0 2px 8px rgba(0,0,0,.1)", marginBottom: 16 }}>
-      <h3>{restaurant.restaurantName}</h3>
-      <p>{restaurant.address}</p>
-      <p>{restaurant.city}, {restaurant.state}</p>
-      <p>Rating: {restaurant.rating}</p>
-      <button onClick={() => onBook && onBook(restaurant)}>Book FREE Reservation</button>
+    <div className={styles.card}>
+      <img src={icon} alt="" className={styles.icon} />
+      <div className={styles.body}>
+        <h3>{restaurant.restaurantName}</h3>
+        <p>{restaurant.address}</p>
+        <p>{restaurant.city}, {restaurant.state}</p>
+        <span className={styles.rating}>
+          <img src={thumb} alt="" /> {restaurant.rating}
+        </span>
+      </div>
+      <div className={styles.actions}>
+        {chips.map((c) => (
+          <span key={c} className={styles.chip}>{c}</span>
+        ))}
+        {onBook && (
+          <button className={styles.book} onClick={() => onBook(restaurant)}>
+            Book FREE Reservation
+          </button>
+        )}
+      </div>
     </div>
   );
 }
