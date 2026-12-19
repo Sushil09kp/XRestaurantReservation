@@ -15,7 +15,7 @@ export default function Footer() {
     <footer style={{ background: "#2aa7ff", color: "#fff", padding: "40px 5% 20px", marginTop: 48 }}>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 40, justifyContent: "space-between" }}>
         <div>
-          <img src={logo} alt="Restaurant logo" height="40" />
+          <img src={logo} alt="Restaurant logo" height="64" />
           <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
             {[fb, twitter, pinterest, yt].map((icon, i) => (
               <img key={i} src={icon} alt="social" height="22" />

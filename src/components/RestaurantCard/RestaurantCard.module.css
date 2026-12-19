@@ -1,4 +1,6 @@
 .card { display: flex; gap: 20px; background: #fff; border-radius: 14px; box-shadow: 0 2px 12px rgba(0,0,0,.08); padding: 20px; margin-bottom: 18px; flex-wrap: wrap; }
+.card { transition: transform .25s ease, box-shadow .25s ease; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(20,33,61,.15); }
 .icon { width: 64px; height: 64px; object-fit: contain; }
 .body { flex: 1; min-width: 220px; }
 .body h3 { margin: 0 0 6px; color: #1b4f8a; }

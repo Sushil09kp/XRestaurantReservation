@@ -1,9 +1,24 @@
-.hero { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 40px 8%; background: linear-gradient(180deg, #eaf5ff, #fff); flex-wrap: wrap; }
-.heroText { max-width: 480px; }
-.heroText h2 { font-size: 44px; margin: 8px 0 12px; }
-.heroText h2 span { color: #2aa7ff; }
-.tag { color: #555; font-size: 14px; }
-.chef { max-width: 280px; width: 100%; }
-.searchCard { max-width: 960px; margin: -24px auto 32px; background: #fff; border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.1); padding: 8px; }
+.hero { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 56px 8% 90px; background: linear-gradient(120deg, #eaf5ff, #f4f0ff, #eaf5ff); background-size: 200% 200%; animation: bg 10s ease infinite; flex-wrap: wrap; }
+.heroText { max-width: 520px; animation: fadeUp .9s ease both; }
+.tag { color: #5a6b8a; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; margin: 0; }
+.heroText h2 { font-size: 56px; line-height: 1.1; margin: 10px 0 16px; }
+.heroText h2 span { background: linear-gradient(90deg, #2aa7ff, #7b61ff, #2aa7ff); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 4s linear infinite; }
+.desc { color: #4a5a78; font-size: 16px; line-height: 1.7; animation: fadeUp 1.2s ease both; }
+
+.chefWrap { position: relative; width: 340px; max-width: 90%; display: grid; place-items: center; }
+.chef { position: relative; z-index: 2; width: 100%; animation: float 4s ease-in-out infinite; filter: drop-shadow(0 18px 24px rgba(20,33,61,.25)); }
+.ring { position: absolute; inset: -14px; border-radius: 50%; border: 3px dashed #2aa7ff; opacity: .6; animation: spin 18s linear infinite; }
+.glow { position: absolute; inset: 10%; border-radius: 50%; background: radial-gradient(circle, rgba(255,166,43,.55), transparent 70%); animation: pulse 3s ease-in-out infinite; }
+
+.searchCard { position: relative; z-index: 3; max-width: 960px; margin: -48px auto 40px; background: #fff; border-radius: 20px; box-shadow: 0 14px 40px rgba(20,33,61,.15); padding: 10px; animation: fadeUp 1s ease both; }
 .offers { max-width: 1100px; margin: 0 auto; padding: 0 16px 40px; }
-@media (max-width: 640px) { .heroText h2 { font-size: 32px; } }
+.offers img { transition: transform .4s ease, box-shadow .4s ease; }
+.offers img:hover { transform: scale(1.04); box-shadow: 0 14px 30px rgba(0,0,0,.2); }
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-18px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse { 0%, 100% { transform: scale(.9); opacity: .6; } 50% { transform: scale(1.1); opacity: 1; } }
+@keyframes shine { to { background-position: 200% center; } }
+@keyframes bg { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 700px) { .heroText h2 { font-size: 38px; } .hero { padding: 36px 6% 80px; } .chefWrap { width: 240px; } }

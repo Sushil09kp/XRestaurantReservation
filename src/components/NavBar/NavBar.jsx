@@ -4,10 +4,12 @@ import logo from "../../assets/restaurant-logo.png";
 
 export default function NavBar() {
   return (
-    <header>
+    <header className={styles.header}>
       <div className={styles.promo}>Skip the wait! Reserve your table online today.</div>
       <nav className={styles.nav}>
-        <Link to="/"><img src={logo} alt="Restaurant logo" height="40" /></Link>
+        <Link to="/">
+          <img src={logo} alt="Restaurant logo" className={styles.logo} />
+        </Link>
         <div className={styles.links}>
           <Link to="/">Find Restaurants</Link>
           <Link to="/">Locations</Link>

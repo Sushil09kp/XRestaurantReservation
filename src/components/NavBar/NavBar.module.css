@@ -1,7 +1,14 @@
-.promo { background: #2aa7ff; color: #fff; text-align: center; font-size: 13px; padding: 6px 12px; }
-.nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 5%; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.08); flex-wrap: wrap; }
-.links { display: flex; gap: 24px; flex-wrap: wrap; }
-.links a { color: #1b1b1b; text-decoration: none; font-size: 15px; }
-.links a:hover { color: #2aa7ff; }
-.cta { background: #2aa7ff; color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 8px; font-size: 14px; }
-@media (max-width: 768px) { .links { gap: 14px; order: 3; width: 100%; justify-content: center; } }
+.header { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); background: rgba(255,255,255,.92); }
+.promo { background: linear-gradient(90deg, #2aa7ff, #7b61ff, #2aa7ff); background-size: 200% 100%; animation: slide 6s linear infinite; color: #fff; text-align: center; font-size: 13px; padding: 7px 12px; letter-spacing: .4px; }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 5%; box-shadow: 0 2px 12px rgba(20,33,61,.08); flex-wrap: wrap; }
+.logo { height: 72px; width: auto; transition: transform .3s ease; }
+.logo:hover { transform: scale(1.08) rotate(-3deg); }
+.links { display: flex; gap: 28px; flex-wrap: wrap; }
+.links a { position: relative; color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; padding: 6px 0; }
+.links a::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--blue); transition: width .3s ease; }
+.links a:hover { color: var(--blue); }
+.links a:hover::after { width: 100%; }
+.cta { background: linear-gradient(135deg, #2aa7ff, #5b8dff); color: #fff; text-decoration: none; padding: 11px 26px; border-radius: 30px; font-size: 14px; font-weight: 600; box-shadow: 0 4px 14px rgba(42,167,255,.4); transition: transform .2s ease, box-shadow .2s ease; }
+.cta:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(42,167,255,.5); }
+@keyframes slide { to { background-position: 200% 0; } }
+@media (max-width: 768px) { .links { gap: 16px; order: 3; width: 100%; justify-content: center; } .logo { height: 56px; } }

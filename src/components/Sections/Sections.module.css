@@ -24,3 +24,5 @@
 .row button, .primary { background: #2aa7ff; color: #fff; border: none; border-radius: 8px; padding: 10px 22px; cursor: pointer; }
 .stores { display: flex; gap: 12px; }
 .stores img { height: 40px; }
+.card { transition: transform .25s ease, box-shadow .25s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(20,33,61,.18); }

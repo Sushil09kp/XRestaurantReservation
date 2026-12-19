@@ -1,0 +1,11 @@
+:root { --blue: #2aa7ff; --blue-dark: #1388e0; --ink: #14213d; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Poppins", sans-serif; color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: "Playfair Display", serif; letter-spacing: .2px; }
+button, input, select, textarea { font-family: inherit; }
+.MuiSelect-select, .MuiMenuItem-root, .MuiInputBase-root { font-family: "Poppins", sans-serif !important; }
+::selection { background: var(--blue); color: #fff; }
+button { transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+button:not(:disabled):hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(42,167,255,.35); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
